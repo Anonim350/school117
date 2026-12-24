@@ -1,0 +1,1 @@
+{"name":"school117-site","version":"1.0.0","private":true,"type":"module","scripts":{"build":"node --check netlify/functions/api.mjs"},"dependencies":{"@netlify/blobs":"^8.1.0"}}
